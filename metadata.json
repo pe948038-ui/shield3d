@@ -1,0 +1,7 @@
+{
+  "name": "Hardcore Shield Renderer 3D",
+  "description": "Transforma bocetos de escudos en renders 3D ultra-realistas con estética hardcore para bandas de música.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
